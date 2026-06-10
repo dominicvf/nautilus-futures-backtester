@@ -1,0 +1,3 @@
+Drop your OHLCV parquet files here, e.g. nq_1m.parquet / mgc_1m.parquet.
+Required columns: ts, open, high, low, close, volume  (ts tz-aware or tz-naive=UTC).
+Parquets are gitignored — they are not committed. Override this dir with $BACKTEST_DATA.

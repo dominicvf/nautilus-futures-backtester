@@ -1,0 +1,14 @@
+# Data (bring your own; large/licensed) — keep the dir, ignore the parquets
+data/*.parquet
+data/*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Optuna / outputs
+*.db
+*.log
+.DS_Store

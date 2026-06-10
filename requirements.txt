@@ -1,0 +1,4 @@
+nautilus_trader>=1.200
+duckdb>=1.0
+pandas>=2.0,<3.0
+optuna>=3.0   # optional: enables TPE optimization (optimize.py falls back to grid without it)
